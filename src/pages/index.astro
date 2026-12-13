@@ -239,12 +239,24 @@ import { marca, producto } from '../data/producto';
 			<section id="reservar" class="reserve-section">
 				<div class="section-container narrow-container">
 					<div class="reserve-card">
-						<span class="section-tag center">Edición muy limitada</span>
-						<h2 class="section-title center">Todavía en producción. <br><span class="italic-title">Reserva la tuya.</span></h2>
-						<p class="reserve-subtitle center">Déjanos tu email y serás de los primeros en saberlo cuando esté lista.</p>
+						{producto.disponible ? (
+							<>
+								<span class="section-tag center">Edición muy limitada</span>
+								<h2 class="section-title center">Ya está aquí. <br><span class="italic-title">Llévate la tuya.</span></h2>
+								<p class="reserve-subtitle center">Campana, tabla de madera de mango y cuchillo. {producto.precio}. Envío desde Gijón.</p>
+								<a href={producto.comprarUrl} class="submit-btn buy-btn">Comprar · {producto.precio}</a>
+								<p class="legal-note center">El pago se hace en laqueseriagijon.com, la tienda de La Quesería Gijón.</p>
+							</>
+						) : (
+							<>
+								<span class="section-tag center">Edición muy limitada</span>
+								<h2 class="section-title center">Todavía en producción. <br><span class="italic-title">Reserva la tuya.</span></h2>
+								<p class="reserve-subtitle center">Déjanos tu email y serás de los primeros en saberlo cuando esté lista.</p>
+							</>
+						)}
 						
 						<!-- Formspree Form -->
-						<form action="https://formspree.io/f/mlgqyngl" method="POST" class="reserve-form">
+						<form action="https://formspree.io/f/mlgqyngl" method="POST" class="reserve-form" hidden={producto.disponible}>
 							<div class="form-grid">
 								<div class="form-group">
 									<label for="name">Nombre</label>
@@ -1290,6 +1302,17 @@ import { marca, producto } from '../data/producto';
 		background-color: #B52020;
 		transform: translateY(-1px);
 		box-shadow: 0 4px 12px rgba(212, 43, 43, 0.2);
+	}
+
+	.reserve-form[hidden] {
+		display: none;
+	}
+
+	.buy-btn {
+		display: block;
+		text-decoration: none;
+		box-sizing: border-box;
+		margin-top: 1.5rem;
 	}
 
 	.legal-note {
