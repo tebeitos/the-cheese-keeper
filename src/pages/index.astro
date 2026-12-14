@@ -75,29 +75,29 @@ import { marca, producto } from '../data/producto';
 				<div class="section-container">
 					<div class="story-inner">
 						<span class="section-tag">La Historia</span>
-						<h2 class="section-title">En 1960, mi abuelo no tenía WiFi pero sabía cómo guardar un buen queso.</h2>
+						<h2 class="section-title story-title">Un homenaje a otra época</h2>
 
-						<p>Uno bien elegido.</p>
+						<p>En 1960, mi abuelo no tenía WiFi pero sabía cómo guardar un buen queso.</p>
 
-						<p>Leonés y de oveja.</p>
+						<p>Uno leonés y de oveja.</p>
 
-						<p>Dentro de una campana metálica roja que lo protegía del aire, del polvo y de seres volantes no identificados.</p>
+						<p>Lo metía dentro de una quesera de campana metálica roja que lo protegía del aire, del polvo y de seres volantes no identificados.</p>
 
 						<div class="story-img-wrapper">
 							<img src="/quesera-antigua.jpg" alt="La quesera antigua de mi abuelo" class="story-original-img" />
 						</div>
 
-						<p>Sesenta años después, aquella quesera permanece indestructible y hoy es una de mis herencias más preciadas.</p>
+						<p>Sesenta años después, aquella quesera es una de mis herencias más preciadas.</p>
 
-						<p>Seguramente tú también tengas una historia parecida.</p>
+						<p>Y es que seguramente tú también tengas una historia parecida.</p>
 
 						<p>Un objeto de tu familia que no era ni el más caro ni el más nuevo, pero que seguía ahí, año tras año, cuando todo lo demás se había roto o pasado de moda.</p>
 
-						<p>El reloj de tu padre. La manta de tu abuela. Eso que, sin saber muy bien por qué, todavía te da paz tenerlo cerca.</p>
+						<p>El reloj de tu padre. La manta de tu abuela. Eso que, sin saber muy bien por qué, te da paz tenerlo cerca.</p>
 
-						<p>The Cheese Keeper nace de esa quesera.</p>
+						<p>The Cheese Keeper nace de todo esto.</p>
 
-						<p>No como una copia, sino como un homenaje a lo que representaba: objetos que se guardan y no se sustituyen.</p>
+						<p>No como una copia, sino como un homenaje a lo que representaba: objetos inmortales que se guardan para siempre.</p>
 
 						<p>Porque algunas cosas no deberían desaparecer.</p>
 
@@ -715,6 +715,19 @@ import { marca, producto } from '../data/producto';
 		font-size: 1.05rem;
 		color: var(--color-text-light);
 		line-height: 1.7;
+	}
+
+	.story .story-title {
+		color: #000;
+		font-size: 3.2rem;
+		line-height: 1.1;
+		margin-bottom: 2rem;
+	}
+
+	@media (max-width: 768px) {
+		.story .story-title {
+			font-size: 2.3rem;
+		}
 	}
 
 	.story-img-wrapper {
